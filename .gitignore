@@ -1,0 +1,6 @@
+# Internal brand spec — not for a public repo
+colors.md
+
+# Source art, already embedded in the app
+*.png
+.DS_Store
